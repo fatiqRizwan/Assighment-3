@@ -1,0 +1,80 @@
+body {
+    background-color: beige;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(2, 2, 240);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+}
+
+#Logo {
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+}
+
+fieldset {
+    background-color: white;
+    height: 300px;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid (252, 252, 252);
+
+
+}
+
+input {
+    height: 30px;
+    width: 90%;
+    border-radius: 5px;
+    border: 1px solid black;
+
+}
+
+#Login {
+    background-color: blue;
+    color: white;
+
+}
+
+#Forget {
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 30px;
+    font-size: small;
+
+}
+
+hr {
+    width: 90%;
+    opacity: 0.5;
+}
+
+#page:hover {
+    background-color: rgba(20, 179, 20, 0.792);
+    transition: calc(1s);
+    color: g;
+    width: 50%;
+
+}
+
+#pop {
+    display: inline;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+#buss {
+    display: inline;
+
+}
+
+#pop:hover {
+    text-decoration: underline;
+    font-size: larger;
+    transition: calc(1s);
+}
